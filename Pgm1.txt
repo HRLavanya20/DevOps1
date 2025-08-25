@@ -1,2 +1,3 @@
 This is the lab of DevOps Lab.
 We are doing the first program, learning basic commands of git
+Until now I have learnt about init commit add config

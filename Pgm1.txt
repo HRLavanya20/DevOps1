@@ -1,0 +1,2 @@
+This is the lab of DevOps Lab.
+We are doing the first program, learning basic commands of git
